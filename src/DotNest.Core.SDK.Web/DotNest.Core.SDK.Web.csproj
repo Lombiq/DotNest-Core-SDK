@@ -1,4 +1,4 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+<Project Sdk="Lombiq.MSBuild.OrchardCore.Web.Sdk/2.1.2-alpha.8.osoe-180">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -11,9 +11,7 @@
   <!-- Orchard Core -->
   <ItemGroup>
     <PackageReference Include="OrchardCore" Version="3.0.1" />
-    <PackageReference Include="OrchardCore.Application.Cms.Targets" Version="3.0.1" />
     <PackageReference Include="OrchardCore.ContentFields" Version="3.0.1" />
-    <PackageReference Include="OrchardCore.Logging.NLog" Version="3.0.1" />
   </ItemGroup>
 
   <!-- Orchard Core Commerce -->
@@ -47,8 +45,6 @@
     <PackageReference Include="Lombiq.Hosting.Tenants.IdleTenantManagement" Version="10.0.0" />
     <PackageReference Include="Lombiq.Hosting.Tenants.Management" Version="10.0.0" />
     <PackageReference Include="Lombiq.Privacy" Version="11.0.0" />
-    <PackageReference Include="Lombiq.Tests.UI.AppExtensions" Version="16.0.1-alpha.3.osoe-1326" />
-    <PackageReference Include="Lombiq.Tests.UI.Shortcuts" Version="16.0.1-alpha.3.osoe-1326" />
     <PackageReference Include="Lombiq.Marketing" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.Pirsch" Version="1.0.1" />
     <PackageReference Include="Lombiq.Marketing.UrlShortener" Version="1.0.1" />
@@ -78,8 +74,6 @@
 
   <!-- Security Updates - make sure to check if these are still necessary -->
   <ItemGroup>
-    <!-- From OrchardCore.Application.Cms.Targets. -->
-    <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.14" NoWarn="NU1510" />
     <!-- From CrestApps.OrchardCore.SignalR. -->
     <PackageReference Include="MessagePack" Version="3.1.12" />
     <PackageReference Include="Microsoft.AspNetCore.SignalR.StackExchangeRedis" Version="10.0.15" NoWarn="NU1510" />
